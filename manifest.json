@@ -1,13 +1,14 @@
 {
   "name": "assets-3d-medieval",
   "description": "3D medieval assets (castles, towers, siege, village)",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "category": "3d",
   "theme": "medieval",
-  "totalAssets": 652,
+  "totalAssets": 809,
   "sources": [
     "Kenney Medieval Rts",
-    "Kenney Castle Kit"
+    "Kenney Castle Kit",
+    "Kenney Mini Dungeon"
   ],
   "assets": [
     {
@@ -10091,6 +10092,2481 @@
         "medieval",
         "kenney",
         "medieval-rts"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/banner",
+      "name": "Banner",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/banner.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/barrel",
+      "name": "Barrel",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/barrel.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/chair",
+      "name": "Chair",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/chair.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-human",
+      "name": "Character Human",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/character-human.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-orc",
+      "name": "Character Orc",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/character-orc.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/chest",
+      "name": "Chest",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/chest.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/coin",
+      "name": "Coin",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/coin.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/column",
+      "name": "Column",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/column.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/dirt",
+      "name": "Dirt",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/dirt.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor-detail",
+      "name": "Floor Detail",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/floor-detail.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor",
+      "name": "Floor",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/floor.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/gate",
+      "name": "Gate",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/gate.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/key",
+      "name": "Key",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/key.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/pot",
+      "name": "Pot",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/pot.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/potion",
+      "name": "Potion",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/potion.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/rocks",
+      "name": "Rocks",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/rocks.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-rectangle",
+      "name": "Shield Rectangle",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/shield-rectangle.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-round",
+      "name": "Shield Round",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/shield-round.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/stairs",
+      "name": "Stairs",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/stairs.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/stones",
+      "name": "Stones",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/stones.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/table",
+      "name": "Table",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/table.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/colormap",
+      "name": "Colormap",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/Textures/colormap.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/trap",
+      "name": "Trap",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/trap.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-half",
+      "name": "Wall Half",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wall-half.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-narrow",
+      "name": "Wall Narrow",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wall-narrow.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-opening",
+      "name": "Wall Opening",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wall-opening.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall",
+      "name": "Wall",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wall.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-spear",
+      "name": "Weapon Spear",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/weapon-spear.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-sword",
+      "name": "Weapon Sword",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/weapon-sword.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-structure",
+      "name": "Wood Structure",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wood-structure.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-support",
+      "name": "Wood Support",
+      "path": "assets/kenney/mini-dungeon/Models/FBX format/wood-support.fbx",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "fbx"
+    },
+    {
+      "id": "kenney-mini-dungeon/banner",
+      "name": "Banner",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/banner.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/barrel",
+      "name": "Barrel",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/barrel.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/chair",
+      "name": "Chair",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/chair.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-human",
+      "name": "Character Human",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/character-human.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-orc",
+      "name": "Character Orc",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/character-orc.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/chest",
+      "name": "Chest",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/chest.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/coin",
+      "name": "Coin",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/coin.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/column",
+      "name": "Column",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/column.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/dirt",
+      "name": "Dirt",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/dirt.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor-detail",
+      "name": "Floor Detail",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/floor-detail.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor",
+      "name": "Floor",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/floor.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/gate",
+      "name": "Gate",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/gate.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/key",
+      "name": "Key",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/key.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/pot",
+      "name": "Pot",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/pot.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/potion",
+      "name": "Potion",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/potion.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/rocks",
+      "name": "Rocks",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/rocks.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-rectangle",
+      "name": "Shield Rectangle",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/shield-rectangle.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-round",
+      "name": "Shield Round",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/shield-round.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/stairs",
+      "name": "Stairs",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/stairs.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/stones",
+      "name": "Stones",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/stones.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/table",
+      "name": "Table",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/table.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/colormap",
+      "name": "Colormap",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/Textures/colormap.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/trap",
+      "name": "Trap",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/trap.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-half",
+      "name": "Wall Half",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wall-half.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-narrow",
+      "name": "Wall Narrow",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wall-narrow.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-opening",
+      "name": "Wall Opening",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wall-opening.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall",
+      "name": "Wall",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wall.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-spear",
+      "name": "Weapon Spear",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/weapon-spear.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-sword",
+      "name": "Weapon Sword",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/weapon-sword.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-structure",
+      "name": "Wood Structure",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wood-structure.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-support",
+      "name": "Wood Support",
+      "path": "assets/kenney/mini-dungeon/Models/GLB format/wood-support.glb",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "glb"
+    },
+    {
+      "id": "kenney-mini-dungeon/banner",
+      "name": "Banner",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/banner.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/banner",
+      "name": "Banner",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/banner.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/barrel",
+      "name": "Barrel",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/barrel.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/barrel",
+      "name": "Barrel",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/barrel.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/chair",
+      "name": "Chair",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/chair.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/chair",
+      "name": "Chair",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/chair.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-human",
+      "name": "Character Human",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/character-human.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-human",
+      "name": "Character Human",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/character-human.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-orc",
+      "name": "Character Orc",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/character-orc.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-orc",
+      "name": "Character Orc",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/character-orc.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/chest",
+      "name": "Chest",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/chest.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/chest",
+      "name": "Chest",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/chest.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/coin",
+      "name": "Coin",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/coin.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/coin",
+      "name": "Coin",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/coin.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/column",
+      "name": "Column",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/column.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/column",
+      "name": "Column",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/column.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/dirt",
+      "name": "Dirt",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/dirt.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/dirt",
+      "name": "Dirt",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/dirt.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor-detail",
+      "name": "Floor Detail",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/floor-detail.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor-detail",
+      "name": "Floor Detail",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/floor-detail.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor",
+      "name": "Floor",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/floor.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor",
+      "name": "Floor",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/floor.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/gate",
+      "name": "Gate",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/gate.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/gate",
+      "name": "Gate",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/gate.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/key",
+      "name": "Key",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/key.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/key",
+      "name": "Key",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/key.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/pot",
+      "name": "Pot",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/pot.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/pot",
+      "name": "Pot",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/pot.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/potion",
+      "name": "Potion",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/potion.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/potion",
+      "name": "Potion",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/potion.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/rocks",
+      "name": "Rocks",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/rocks.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/rocks",
+      "name": "Rocks",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/rocks.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-rectangle",
+      "name": "Shield Rectangle",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/shield-rectangle.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-rectangle",
+      "name": "Shield Rectangle",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/shield-rectangle.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-round",
+      "name": "Shield Round",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/shield-round.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-round",
+      "name": "Shield Round",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/shield-round.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/stairs",
+      "name": "Stairs",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/stairs.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/stairs",
+      "name": "Stairs",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/stairs.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/stones",
+      "name": "Stones",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/stones.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/stones",
+      "name": "Stones",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/stones.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/table",
+      "name": "Table",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/table.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/table",
+      "name": "Table",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/table.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/colormap",
+      "name": "Colormap",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/Textures/colormap.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/trap",
+      "name": "Trap",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/trap.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/trap",
+      "name": "Trap",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/trap.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-half",
+      "name": "Wall Half",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-half.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-half",
+      "name": "Wall Half",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-half.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-narrow",
+      "name": "Wall Narrow",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-narrow.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-narrow",
+      "name": "Wall Narrow",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-narrow.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-opening",
+      "name": "Wall Opening",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-opening.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-opening",
+      "name": "Wall Opening",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall-opening.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall",
+      "name": "Wall",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall",
+      "name": "Wall",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wall.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-spear",
+      "name": "Weapon Spear",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/weapon-spear.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-spear",
+      "name": "Weapon Spear",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/weapon-spear.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-sword",
+      "name": "Weapon Sword",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/weapon-sword.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-sword",
+      "name": "Weapon Sword",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/weapon-sword.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-structure",
+      "name": "Wood Structure",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wood-structure.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-structure",
+      "name": "Wood Structure",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wood-structure.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-support",
+      "name": "Wood Support",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wood-support.mtl",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "mtl"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-support",
+      "name": "Wood Support",
+      "path": "assets/kenney/mini-dungeon/Models/OBJ format/wood-support.obj",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon",
+        "3d"
+      ],
+      "fileType": "obj"
+    },
+    {
+      "id": "kenney-mini-dungeon/variation-a",
+      "name": "Variation A",
+      "path": "assets/kenney/mini-dungeon/Models/Textures/variation-a.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/Preview (Variation A)",
+      "name": "Preview (Variation A)",
+      "path": "assets/kenney/mini-dungeon/Preview (Variation A).png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/mini-dungeon/Preview.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/banner",
+      "name": "Banner",
+      "path": "assets/kenney/mini-dungeon/Previews/banner.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/barrel",
+      "name": "Barrel",
+      "path": "assets/kenney/mini-dungeon/Previews/barrel.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/chair",
+      "name": "Chair",
+      "path": "assets/kenney/mini-dungeon/Previews/chair.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-human",
+      "name": "Character Human",
+      "path": "assets/kenney/mini-dungeon/Previews/character-human.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/character-orc",
+      "name": "Character Orc",
+      "path": "assets/kenney/mini-dungeon/Previews/character-orc.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/chest",
+      "name": "Chest",
+      "path": "assets/kenney/mini-dungeon/Previews/chest.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/coin",
+      "name": "Coin",
+      "path": "assets/kenney/mini-dungeon/Previews/coin.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/column",
+      "name": "Column",
+      "path": "assets/kenney/mini-dungeon/Previews/column.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/dirt",
+      "name": "Dirt",
+      "path": "assets/kenney/mini-dungeon/Previews/dirt.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor-detail",
+      "name": "Floor Detail",
+      "path": "assets/kenney/mini-dungeon/Previews/floor-detail.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/floor",
+      "name": "Floor",
+      "path": "assets/kenney/mini-dungeon/Previews/floor.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/gate",
+      "name": "Gate",
+      "path": "assets/kenney/mini-dungeon/Previews/gate.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/key",
+      "name": "Key",
+      "path": "assets/kenney/mini-dungeon/Previews/key.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/pot",
+      "name": "Pot",
+      "path": "assets/kenney/mini-dungeon/Previews/pot.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/potion",
+      "name": "Potion",
+      "path": "assets/kenney/mini-dungeon/Previews/potion.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/rocks",
+      "name": "Rocks",
+      "path": "assets/kenney/mini-dungeon/Previews/rocks.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-rectangle",
+      "name": "Shield Rectangle",
+      "path": "assets/kenney/mini-dungeon/Previews/shield-rectangle.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/shield-round",
+      "name": "Shield Round",
+      "path": "assets/kenney/mini-dungeon/Previews/shield-round.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/stairs",
+      "name": "Stairs",
+      "path": "assets/kenney/mini-dungeon/Previews/stairs.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/stones",
+      "name": "Stones",
+      "path": "assets/kenney/mini-dungeon/Previews/stones.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/table",
+      "name": "Table",
+      "path": "assets/kenney/mini-dungeon/Previews/table.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/trap",
+      "name": "Trap",
+      "path": "assets/kenney/mini-dungeon/Previews/trap.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-half",
+      "name": "Wall Half",
+      "path": "assets/kenney/mini-dungeon/Previews/wall-half.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-narrow",
+      "name": "Wall Narrow",
+      "path": "assets/kenney/mini-dungeon/Previews/wall-narrow.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall-opening",
+      "name": "Wall Opening",
+      "path": "assets/kenney/mini-dungeon/Previews/wall-opening.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wall",
+      "name": "Wall",
+      "path": "assets/kenney/mini-dungeon/Previews/wall.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-spear",
+      "name": "Weapon Spear",
+      "path": "assets/kenney/mini-dungeon/Previews/weapon-spear.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/weapon-sword",
+      "name": "Weapon Sword",
+      "path": "assets/kenney/mini-dungeon/Previews/weapon-sword.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-structure",
+      "name": "Wood Structure",
+      "path": "assets/kenney/mini-dungeon/Previews/wood-structure.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/wood-support",
+      "name": "Wood Support",
+      "path": "assets/kenney/mini-dungeon/Previews/wood-support.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-mini-dungeon/Sample",
+      "name": "Sample",
+      "path": "assets/kenney/mini-dungeon/Sample.png",
+      "source": "Kenney Mini Dungeon",
+      "sourceUrl": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "tags": [
+        "3d",
+        "medieval",
+        "kenney",
+        "mini-dungeon"
       ],
       "fileType": "png"
     }

@@ -4,7 +4,7 @@
 
 ## Stats
 
-- **Total assets**: 652
+- **Total assets**: 809
 - **License**: CC0-1.0 (all Kenney assets are public domain)
 - **Source**: [kenney.nl](https://kenney.nl)
 
@@ -14,6 +14,7 @@
 |------|--------|---------|------|
 | Kenney Castle Kit | 392 | CC0-1.0 | [Link](https://kenney.nl/assets/castle-kit) |
 | Kenney Medieval Rts | 260 | CC0-1.0 | [Link](https://kenney.nl/assets/medieval-rts) |
+| Kenney Mini Dungeon | 157 | CC0-1.0 | [Link](https://kenney.nl/assets/mini-dungeon) |
 
 ## Structure
 
@@ -22,7 +23,7 @@ assets-3d-medieval/
 ├── assets/kenney/    # Organized by source pack
 ├── previews/         # Pack preview images
 ├── LICENSES/         # License files per pack
-├── manifest.json     # Machine-readable asset index (652 entries)
+├── manifest.json     # Machine-readable asset index (809 entries)
 ├── tags.json         # Genre, theme, style tags
 └── README.md
 ```
